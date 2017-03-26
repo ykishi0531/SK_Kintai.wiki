@@ -223,3 +223,11 @@ httpsとSSHとあるけど、httpsのみ。
 ## <a name="section5">参考になりそうなサイト
 * [Git 再入門 リモートリポジトリを使った作業](http://www.yunabe.jp/docs/relearning_git_remote.html)  
 * [基本的なGitコマンドまとめ](http://qiita.com/2m1tsu3/items/6d49374230afab251337)
+
+***
+
+## 最後に
+  Gitの操作について、読むだけより実際やってみた方が、圧倒的に理解が早いです。  
+  自分のアカウントで、テスト用のリポジトリを作ってみたり、  
+  以下Sandboxのプロジェクトで実験してみたりしてください。  
+  [Sandbox](https://github.com/ykishi0531/sandbox)
